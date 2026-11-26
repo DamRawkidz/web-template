@@ -46,12 +46,18 @@
 <form [formGroup]="form">
   {{ user}}
   <span>input</span>
-  <input formControlName="firstName">
+  <mat-form-field>
+    <mat-label>First name</mat-label>
+    <input matInput formControlName="firstName">
+  </mat-form-field>
   <h1>Form Array Name</h1>
   <ng-container formArrayName="address">
     @for (form of form['controls']['address']['controls']; track $index;let i =$index) {
     <ng-container [formGroupName]="i">
-      <input formControlName="road">
+      <mat-form-field>
+        <mat-label>Road</mat-label>
+        <input matInput formControlName="road">
+      </mat-form-field>
     </ng-container>
     }
   </ng-container>

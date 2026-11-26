@@ -1,6 +1,8 @@
 import { CommonModule } from '@angular/common';
 import { ChangeDetectionStrategy, Component, DestroyRef, Input, OnChanges, OnDestroy, OnInit, SimpleChanges, booleanAttribute, inject, numberAttribute } from '@angular/core';
 import { AbstractControl, FormArray, FormBuilder, FormControl, FormGroup, FormResetEvent, PristineChangeEvent, ReactiveFormsModule, StatusChangeEvent, TouchedChangeEvent, Validators, ValueChangeEvent, FormSubmittedEvent } from '@angular/forms';
+import { MatFormFieldModule } from '@angular/material/form-field';
+import { MatInputModule } from '@angular/material/input';
 import { Router } from '@angular/router';
 import { combineLatest, forkJoin, of } from 'rxjs';
 import { concatMap } from 'rxjs/operators';
@@ -49,7 +51,9 @@ function inputTransFormer(argu: string) {
     selector: 'app-ex-components',
     imports: [
         ReactiveFormsModule,
-        CommonModule
+        CommonModule,
+        MatFormFieldModule,
+        MatInputModule
     ],
     templateUrl: './ex-components.component.html',
     styleUrl: './ex-components.component.scss',
