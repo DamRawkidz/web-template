@@ -8,7 +8,9 @@
     "test": "ng test --verbose --watch",
     "test:ci": "ng test --verbose",
     "lint": "ng lint",
-    "e2e": "ng e2e"
+    "e2e": "ng e2e",
+    "storybook": "ng run lifehood-backend:storybook",
+    "build-storybook": "ng run lifehood-backend:build-storybook"
   },
   "private": true,
   "dependencies": {
@@ -35,29 +37,44 @@
     "zone.js": "~0.15.0"
   },
   "devDependencies": {
+    "@analogjs/vite-plugin-angular": "^2.7.3",
     "@angular-builders/jest": "22.0.1",
+    "@angular-devkit/architect": "^0.2202.4",
     "@angular-devkit/build-angular": "^22.2.5",
+    "@angular-devkit/core": "^22.2.4",
+    "@angular/build": "^22.2.4",
     "@angular/cli": "^22.2.5",
     "@angular/compiler-cli": "^22.2.4",
     "@angular/language-service": "^22.2.4",
     "@briebug/jest-schematic": "^6.0.0",
+    "@chromatic-com/storybook": "^5.6.0",
     "@ngrx/schematics": "^22.0.1",
+    "@storybook/addon-a11y": "^10.6.9",
+    "@storybook/addon-docs": "^10.6.9",
+    "@storybook/addon-vitest": "^10.6.9",
+    "@storybook/angular-vite": "^10.6.9",
     "@tailwindcss/aspect-ratio": "^0.4.0",
     "@tailwindcss/forms": "^0.5.2",
     "@tailwindcss/typography": "^0.5.2",
     "@types/jasminewd2": "~2.0.3",
     "@types/jest": "29.5.6",
     "@types/node": "^12.11.1",
+    "@vitest/browser-playwright": "^4",
+    "@vitest/coverage-v8": "^4",
     "autoprefixer": "^10.4.7",
     "codelyzer": "^6.0.0",
     "jasmine-spec-reporter": "~5.0.0",
     "jest": "^30.0.0",
+    "playwright": "^1.65.1",
     "postcss": "^8.4.13",
     "protractor": "~7.0.0",
+    "storybook": "^10.6.9",
     "stylelint-config-standard": "^25.0.0",
     "tailwindcss": "^3.0.24",
     "ts-node": "~7.0.0",
     "tslint": "~6.1.0",
-    "typescript": "~6.0.3"
+    "typescript": "~6.0.3",
+    "vite": "^8.4.0",
+    "vitest": "^4"
   }
 }

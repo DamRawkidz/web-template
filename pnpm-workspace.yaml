@@ -4,3 +4,5 @@ allowBuilds:
   lmdb: false
   msgpackr-extract: false
   unrs-resolver: false
+minimumReleaseAgeExclude:
+  - vite@8.4.0

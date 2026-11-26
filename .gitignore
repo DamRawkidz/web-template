@@ -48,3 +48,6 @@ Thumbs.db
 
 # graphify
 graphify-out/
+
+*storybook.log
+storybook-static
