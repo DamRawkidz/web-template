@@ -4,7 +4,7 @@ module.exports = {
     themes: [
       {
         light: {
-          ...require("daisyui/src/theming/themes")["light"],
+          // ...require("daisyui/src/theming/themes")["light"],
           // accent: "CCEA67",
           // success: "CCEA67",
         },
@@ -25,6 +25,6 @@ module.exports = {
     require("@tailwindcss/typography"),
     require("@tailwindcss/aspect-ratio"),
     require("@tailwindcss/forms")({ strategy: "class" }),
-    require("daisyui"),
+    // require("daisyui"),
   ],
 };
